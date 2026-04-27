@@ -1,0 +1,19 @@
+[2m13:49:16[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "lucide-react" from "src/App.jsx". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/GitHub/posto/src/App.jsx[39m:16:7
+[33m  31 |    Search,
+  32 |    UserRound
+  33 |  } from "lucide-react";
+     |          ^
+  34 |  import {
+  35 |    listarAbastecimentosHoje,[39m
+      at TransformPluginContext._formatError (file:///C:/GitHub/posto/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49258:41)
+      at TransformPluginContext.error (file:///C:/GitHub/posto/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49253:16)
+      at normalizeUrl (file:///C:/GitHub/posto/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64307:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at async file:///C:/GitHub/posto/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64439:39
+      at async Promise.all (index 4)
+      at async TransformPluginContext.transform (file:///C:/GitHub/posto/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64366:7)
+      at async PluginContainer.transform (file:///C:/GitHub/posto/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49099:18)
+      at async loadAndTransform (file:///C:/GitHub/posto/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:51978:27)
+      at async viteTransformMiddleware (file:///C:/GitHub/posto/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:62106:24)

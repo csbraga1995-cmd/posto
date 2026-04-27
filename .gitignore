@@ -1,0 +1,12 @@
+node_modules/
+dist/
+coverage/
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+backend/.env
+.DS_Store

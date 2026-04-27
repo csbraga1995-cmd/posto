@@ -1,0 +1,41 @@
+
+> posto-frontend@1.0.0 dev
+> vite --host 127.0.0.1 --port 4173 --strictPort
+
+
+  [32m[1mVITE[22m v5.4.21[39m  [2mready in [0m[1m574[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://127.0.0.1:[1m4173[22m/[39m
+[2m13:49:16[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m13:51:06[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/estilos/globais.css[22m
+[2m13:51:26[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/mocks/dadosPosto.js[22m
+[2m13:53:55[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/App.jsx[22m
+[2m14:11:44[22m [36m[1m[vite][22m[39m [32m✨ new dependencies optimized: [33mlucide-react[32m[39m
+[2m14:11:44[22m [36m[1m[vite][22m[39m [32m✨ optimized dependencies changed. reloading[39m
+[2m14:12:23[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/estilos/globais.css[22m
+[2m14:18:37[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m14:18:51[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m14:19:03[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m14:20:03[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/estilos/globais.css[22m
+[2m14:29:14[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m14:29:21[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m14:29:34[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m14:29:53[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m14:30:13[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m14:30:56[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/estilos/globais.css[22m
+[2m14:31:08[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/estilos/globais.css[22m
+[2m14:35:29[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m14:35:41[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m14:35:57[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m14:36:07[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m14:36:42[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m14:36:53[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m14:37:18[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m14:37:36[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m14:37:57[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/estilos/globais.css[22m
+[2m14:38:05[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/estilos/globais.css[22m
+[2m14:43:54[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m14:46:07[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m14:46:24[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m14:46:38[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m14:47:03[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.jsx[22m

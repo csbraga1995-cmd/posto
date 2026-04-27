@@ -1,0 +1,221 @@
+{
+  "info": {
+    "_postman_id": "9f17bd04-74ac-4ec1-8eca-451c914d1635",
+    "name": "Posto API Local",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "description": "Collection base para backend do posto. Todas as respostas seguem: { dados: [], statusCode, mensagem }."
+  },
+  "item": [
+    {
+      "name": "obter_resumo_posto",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "apiKey",
+            "value": "{{api_key}}",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "{{base_url}}/api/obter_resumo_posto",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "obter_resumo_posto"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "sucesso",
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "body": "{\n  \"dados\": [\n    {\n      \"nome_posto\": \"Posto Central\",\n      \"cnpj\": \"12.345.678/0001-99\",\n      \"cidade\": \"Sao Paulo\",\n      \"uf\": \"SP\",\n      \"total_bombas_ativas\": 6,\n      \"total_tanques_monitorados\": 4,\n      \"faturamento_dia\": 18420.5,\n      \"total_abastecimentos_dia\": 56,\n      \"litros_vendidos_dia\": 4150,\n      \"preco_medio_litro\": 5.12\n    }\n  ],\n  \"statusCode\": 200,\n  \"mensagem\": \"sucesso\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "listar_bombas",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "apiKey",
+            "value": "{{api_key}}",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "{{base_url}}/api/listar_bombas",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "listar_bombas"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "sucesso",
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "body": "{\n  \"dados\": [\n    {\n      \"id_bomba\": 1,\n      \"codigo_bomba\": \"B-01\",\n      \"tipo_combustivel\": \"Gasolina Comum\",\n      \"status\": \"Ativa\",\n      \"litros_dia\": 980\n    }\n  ],\n  \"statusCode\": 200,\n  \"mensagem\": \"sucesso\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "listar_tanques",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "apiKey",
+            "value": "{{api_key}}",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "{{base_url}}/api/listar_tanques",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "listar_tanques"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "sucesso",
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "body": "{\n  \"dados\": [\n    {\n      \"id_tanque\": 1,\n      \"codigo_tanque\": \"T-01\",\n      \"tipo_combustivel\": \"Gasolina Comum\",\n      \"capacidade_total_litros\": 20000,\n      \"volume_atual_litros\": 9200,\n      \"percentual_ocupacao\": 46,\n      \"status\": \"Normal\"\n    }\n  ],\n  \"statusCode\": 200,\n  \"mensagem\": \"sucesso\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "listar_precos_combustiveis",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "apiKey",
+            "value": "{{api_key}}",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "{{base_url}}/api/listar_precos_combustiveis",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "listar_precos_combustiveis"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "sucesso",
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "body": "{\n  \"dados\": [\n    {\n      \"id_preco\": 1,\n      \"tipo_combustivel\": \"Gasolina Comum\",\n      \"preco_litro\": 5.69,\n      \"data_inicio_vigencia\": \"2026-04-25\"\n    }\n  ],\n  \"statusCode\": 200,\n  \"mensagem\": \"sucesso\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "listar_abastecimentos_hoje",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "apiKey",
+            "value": "{{api_key}}",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "{{base_url}}/api/listar_abastecimentos_hoje",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "listar_abastecimentos_hoje"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "sucesso",
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "body": "{\n  \"dados\": [\n    {\n      \"id_abastecimento\": 4501,\n      \"bomba\": \"Bomba 03\",\n      \"tipo_combustivel\": \"Gasolina Comum\",\n      \"litros\": 32.5,\n      \"valor_total\": 191.42,\n      \"forma_pagamento\": \"Cartao\",\n      \"frentista\": \"Joao\",\n      \"horario\": \"10:24\",\n      \"status\": \"Finalizado\"\n    }\n  ],\n  \"statusCode\": 200,\n  \"mensagem\": \"sucesso\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "registrar_abastecimento",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "apiKey",
+            "value": "{{api_key}}",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"posto_id\": 1,\n  \"bomba_id\": 3,\n  \"tipo_combustivel\": \"Etanol\",\n  \"litros\": 20.5,\n  \"valor_total\": 82,\n  \"forma_pagamento\": \"Pix\",\n  \"frentista\": \"Joao\",\n  \"placa_veiculo\": \"ABC1D23\"\n}"
+        },
+        "url": {
+          "raw": "{{base_url}}/api/registrar_abastecimento",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "registrar_abastecimento"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "sucesso",
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "body": "{\n  \"dados\": [\n    {\n      \"id_abastecimento\": 9999,\n      \"posto_id\": 1,\n      \"bomba_id\": 3,\n      \"tipo_combustivel\": \"Etanol\",\n      \"litros\": 20.5,\n      \"valor_total\": 82,\n      \"forma_pagamento\": \"Pix\",\n      \"frentista\": \"Joao\",\n      \"placa_veiculo\": \"ABC1D23\",\n      \"status\": \"Finalizado\"\n    }\n  ],\n  \"statusCode\": 200,\n  \"mensagem\": \"sucesso\"\n}"
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://localhost:8000"
+    },
+    {
+      "key": "api_key",
+      "value": "sua_api_key_aqui"
+    }
+  ]
+}
